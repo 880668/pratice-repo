@@ -11,4 +11,4 @@ ApplicationContext con=SpringApplication.run(SpringBootday3Application.class, ar
 //		repo.saveAll(Arrays.asList(e,e1,e2,e3));
 		
 		Student s1=repo.findBySnameAndSid("Siva",101);
-		System.out.println(s1);;
+		System.out.println(s1);;;
