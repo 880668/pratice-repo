@@ -1,0 +1,14 @@
+ApplicationContext con=SpringApplication.run(SpringBootday3Application.class, args);
+		
+		StudentRepo repo=con.getBean(StudentRepo.class);
+		
+		
+		
+//		Student e=new Student(101,"Siva");
+//		Student e1=new Student(102,"Siri");
+//		Student e2=new Student(103,"Ram");
+//		Student e3=new Student(104,"Mani");
+//		repo.saveAll(Arrays.asList(e,e1,e2,e3));
+		
+		Student s1=repo.findBySnameAndSid("Siva",101);
+		System.out.println(s1);
